@@ -6,7 +6,7 @@ dari ringkasan materi pelajaran (teks atau file PDF/TXT).
 
 > Tugas Pertemuan 11 — Tema A: Asisten Pembuat Soal & Evaluasi Otomatis
 
-🔗 **Demo aplikasi:** `https://<nama-app>.streamlit.app` *(ganti setelah deploy)*
+🔗 **Demo aplikasi:** https://soalgen-ai-upgris.streamlit.app
 
 ## ✨ Fitur
 - Input materi lewat teks atau unggah **PDF/TXT**
@@ -35,7 +35,7 @@ soalgen-ai/
 
 ## 🚀 Menjalankan di Lokal
 ```bash
-git clone https://github.com/<username>/soalgen-ai.git
+git clone https://github.com/gausdiaklianda069/soalgen-ai.git
 cd soalgen-ai
 python -m venv venv
 venv\Scripts\activate          # Windows  (Linux/Mac: source venv/bin/activate)
